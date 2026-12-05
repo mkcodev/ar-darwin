@@ -9,7 +9,7 @@
 [![Estado: en desarrollo](https://img.shields.io/badge/estado-en%20desarrollo-orange?style=flat)](#-roadmap)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue?style=flat)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/mkcodev/ar-darwin/ci.yml?branch=main&style=flat&label=CI)](https://github.com/mkcodev/ar-darwin/actions/workflows/ci.yml)
-[![Tests: 1248](https://img.shields.io/badge/tests-1248%20passing-brightgreen?style=flat)](#-calidad)
+[![Tests: 1286](https://img.shields.io/badge/tests-1286%20passing-brightgreen?style=flat)](#-calidad)
 <br>
 ![Expo](https://img.shields.io/badge/Expo-57-000020?style=flat&logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-0.86-61DAFB?style=flat&logo=react&logoColor=black)
@@ -193,12 +193,12 @@ Detalle completo en [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ## ✅ Calidad
 
-**1248 tests** en 33 archivos, todos pasando (ejecutados con `vitest run` sobre `main`):
+**1286 tests** en 35 archivos, todos pasando (ejecutados con `vitest run` sobre `main`):
 
 | Paquete | Archivos | Tests |
 | --- | --- | --- |
-| `@ar-darwin/core` | 29 | 840 |
-| `@ar-darwin/ui` | 3 | 386 |
+| `@ar-darwin/core` | 31 | 877 |
+| `@ar-darwin/ui` | 3 | 387 |
 | `@ar-darwin/i18n` | 1 | 22 |
 
 Las apps solo tienen `typecheck`; no hay tests de interfaz todavía (el flujo principal con Maestro está en el roadmap) ni informe de cobertura.
@@ -220,7 +220,7 @@ El proyecto se construye con [Claude Code](https://claude.com/claude-code). Lo v
 - **Reglas escritas:** [`CLAUDE.md`](CLAUDE.md) fija el stack, las reglas de código y el modo de trabajo (una tarea del roadmap por sesión, empezando en modo plan y esperando aprobación). [`docs/PROMPTS.md`](docs/PROMPTS.md) guarda los prompts por fase.
 - **Flujo de git:** issue → rama → commits pequeños → PR con `Closes #N` → CI en verde → squash merge ([`docs/FLUJO.md`](docs/FLUJO.md)). Hay 49 PRs fusionadas.
 - **Revisión:** la PR se fusiona de forma automática solo con CI verde, sin desviarse del plan aprobado y sin dependencias nuevas sin aprobar. Si falla una condición, se para y se revisa el diff a mano.
-- **Tests como red de seguridad:** 1248 tests sobre la lógica pura, más `typecheck`, `lint` y bundles en cada PR.
+- **Tests como red de seguridad:** 1286 tests sobre la lógica pura, más `typecheck`, `lint` y bundles en cada PR.
 - **Trazabilidad:** 11 de los 51 commits de `main` llevan `Co-authored-by: Claude`.
 
 <!-- TODO: añadir cómo revisas tú el código generado (qué miras, qué rechazas). Aquí solo van hechos del historial. -->
